@@ -4,7 +4,7 @@ An early, browser-based concept for exploring how a limited repair budget might 
 
 ## Run
 
-Open `index.html` in a modern browser. No installation or account is required. Adjust the budget to compare an individual-priority baseline with an exhaustive search over repair combinations.
+Open `index.html` in a modern browser. No installation or account is required. Adjust the budget to compare an individual-priority baseline with an exhaustive search over repair combinations. Add, edit, and remove barriers and routes in the scenario editor; changes are saved locally in your browser. Routes without any selected barriers are excluded from the comparison. The prototype limits scenarios to 15 barriers.
 
 Run checks with `node test.js`.
 
@@ -15,3 +15,5 @@ A route is complete only when all its listed barriers are selected. Plan A greed
 ## Next steps
 
 Validate the problem and priorities with people who use the routes and facilities staff; collect measurements with appropriate permission; add editable data and explore sensor integration. AI-assisted data entry is a possible future feature, not part of this prototype.
+
+See [FIVE_DAY_PLAN.md](FIVE_DAY_PLAN.md) for the sprint and evidence requirements.

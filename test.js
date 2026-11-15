@@ -1,1 +1,3 @@
 const assert=require('node:assert/strict');const {compare,evaluate}=require('./logic');assert.equal(compare(0).best.score,0);assert.equal(evaluate(['door']).completed.length,0);assert.equal(compare(7000).best.score,5);assert.equal(compare(10000).best.score,9);assert.equal(compare(8500).baseline.score,0);assert.ok(compare(10000).best.cost<=10000);assert.equal(compare(100000).best.completed.length,3);console.log('All route comparison checks passed.');
+
+const customB=[{id:'a',cost:2,priority:1},{id:'b',cost:3,priority:2}];const customR=[{name:'Trip',points:7,barriers:['a','b']}];assert.equal(compare(5,customB,customR).best.score,7);assert.equal(compare(4,customB,customR).best.score,0);
