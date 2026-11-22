@@ -1,6 +1,6 @@
 # The Last Curb
 
-An early, browser-based concept for exploring how a limited repair budget might complete priority trips. All example routes, barriers, priorities and costs are fictional. It does not assess accessibility or legal compliance.
+An early, browser-based concept for exploring how a limited repair budget might complete priority trips. All example routes, barriers, priorities and costs are fictional.
 
 ## Run
 
